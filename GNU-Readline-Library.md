@@ -1,5 +1,5 @@
 # GNU Readline Library
-
+[원문 출처](https://tiswww.case.edu/php/chet/readline/readline.html)
 
 
 ### Pogramming with GNU Readline
